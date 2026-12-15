@@ -838,89 +838,89 @@ Error description: %4</source>
 <context>
     <name>Companion</name>
     <message>
-        <location filename="../companion.cpp" line="64"/>
+        <location filename="../companion.cpp" line="65"/>
         <source>The saved settings could not be imported, please try again or continue with current settings.</source>
         <translation>Не вдалося імпортувати збережені налаштування. Спробуйте ще раз або продовжте з поточними налаштуваннями.</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="78"/>
+        <location filename="../companion.cpp" line="79"/>
         <source>Import from File</source>
         <translation>Імпортувати з файлу</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="79"/>
+        <location filename="../companion.cpp" line="80"/>
         <source>Do not import</source>
         <translation>Не імпортувати</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="84"/>
+        <location filename="../companion.cpp" line="85"/>
         <source>We have found possible Companion settings backup file(s).
 Do you want to import settings from a file?</source>
         <translation>Знайдено можливі файли резервних копій налаштувань Companion.
 Бажаєте імпортувати налаштування з файлу?</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="86"/>
+        <location filename="../companion.cpp" line="87"/>
         <source>Import settings from a file, or start with current values.</source>
         <translation>Імпортуйте налаштування з файлу або почніть із поточних значень.</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="108"/>
+        <location filename="../companion.cpp" line="109"/>
         <source>Select %1:</source>
         <translation>Вибрати %1:</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="129"/>
+        <location filename="../companion.cpp" line="130"/>
         <source>Save application settings to file...</source>
         <translation>Зберегти налаштування застосунку до файлу...</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="130"/>
+        <location filename="../companion.cpp" line="131"/>
         <source>Load application settings from file or previous version...</source>
         <translation>Завантажити налаштування застосунку з файлу або попередньої версії...</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="131"/>
+        <location filename="../companion.cpp" line="132"/>
         <source>Reset ALL application settings to default and remove radio profiles...</source>
         <translation>Скинути ВСІ налаштування застосунку до типових значень і видалити профілі апаратури...</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="132"/>
+        <location filename="../companion.cpp" line="133"/>
         <source>Exit before settings initialization and application startup.</source>
         <translation>Вийти до ініціалізації налаштувань і запуску застосунку.</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="133"/>
+        <location filename="../companion.cpp" line="134"/>
         <source>Launch the standalone simulator instead, passing it any other arguments.</source>
         <translation>Запустити окремий симулятор замість цього, передавши йому решту аргументів.</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="134"/>
+        <location filename="../companion.cpp" line="135"/>
         <source>Print version number and exit.</source>
         <translation>Вивести номер версії та вийти.</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="135"/>
+        <location filename="../companion.cpp" line="136"/>
         <source>Print this help text.</source>
         <translation>Вивести цю довідку.</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="163"/>
+        <location filename="../companion.cpp" line="166"/>
         <source>Unable to launch the simulator: %1</source>
         <translation>Не вдалося запустити симулятор: %1</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="198"/>
+        <location filename="../companion.cpp" line="201"/>
         <source>Reset ALL application preferences to default values and remove radio profiles, are you sure?</source>
         <translation>Скинути ВСІ параметри застосунку до типових значень і видалити профілі апаратури. Ви впевнені?</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="203"/>
+        <location filename="../companion.cpp" line="206"/>
         <source>Would you like to perform a backup first?</source>
         <translation>Бажаєте спочатку створити резервну копію?</translation>
     </message>
     <message>
-        <location filename="../companion.cpp" line="210"/>
+        <location filename="../companion.cpp" line="213"/>
         <source>Application preferences were reset and saved.</source>
         <translation>Параметри застосунку скинуто та збережено.</translation>
     </message>
@@ -985,27 +985,27 @@ Do you want to import settings from a file?</source>
         <translation>Натисніть &quot;Повторити&quot;, щоб вибрати інший файл.</translation>
     </message>
     <message>
-        <location filename="../helpers.cpp" line="411"/>
+        <location filename="../helpers.cpp" line="425"/>
         <source>Simulator for this firmware is not yet available</source>
         <translation>Симулятор для цієї прошивки ще недоступний</translation>
     </message>
     <message>
-        <location filename="../helpers.cpp" line="438"/>
+        <location filename="../helpers.cpp" line="452"/>
         <source>Uknown error during Simulator startup.</source>
         <translation>Невідома помилка під час запуску симулятора.</translation>
     </message>
     <message>
-        <location filename="../helpers.cpp" line="439"/>
+        <location filename="../helpers.cpp" line="453"/>
         <source>Simulator Error</source>
         <translation>Помилка симулятора</translation>
     </message>
     <message>
-        <location filename="../helpers.cpp" line="447"/>
+        <location filename="../helpers.cpp" line="461"/>
         <source>Data Load Error</source>
         <translation>Помилка завантаження даних</translation>
     </message>
     <message>
-        <location filename="../helpers.cpp" line="447"/>
+        <location filename="../helpers.cpp" line="461"/>
         <source>Error occurred while starting simulator.</source>
         <translation>Під час запуску симулятора сталася помилка.</translation>
     </message>
@@ -2246,12 +2246,12 @@ To &lt;b&gt;remove a remembered entry&lt;/b&gt; from the filter  list, first cho
         <translation>Увімкнути або вимкнути фільтр.</translation>
     </message>
     <message>
-        <location filename="../simulation/debugoutput.cpp" line="267"/>
+        <location filename="../simulation/debugoutput.cpp" line="268"/>
         <source>&lt;html&gt;&lt;head&gt;&lt;style&gt;kbd {background-color: palette(alternate-base); font-size: large; white-space: nowrap;}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;The filter supports two syntax types: basic matching with common wildcards as well as full Perl-style (&lt;code&gt;pcre&lt;/code&gt;) Regular Expressions.&lt;/p&gt;&lt;p&gt;By default a filter will only show lines which match (&lt;b&gt;inclusive&lt;/b&gt;). To make an &lt;b&gt;exclusive&lt;/b&gt; filter which removes matching lines, prefix the filter expression with a &lt;kbd&gt;!&lt;/kbd&gt; (exclamation mark).&lt;/p&gt;&lt;p&gt;To use &lt;b&gt;Regular Expressions&lt;/b&gt; (RegEx), prefix the filter text with a &lt;kbd&gt;/&lt;/kbd&gt; (slash) or &lt;kbd&gt;^&lt;/kbd&gt; (up caret). &lt;ul&gt;&lt;li&gt;Put the &lt;kbd&gt;/&lt;/kbd&gt; or &lt;kbd&gt;^&lt;/kbd&gt; after the exclusive &lt;kbd&gt;!&lt;/kbd&gt; indicator if you&apos;re using one.&lt;/li&gt;&lt;li&gt;By default the match is case-sensitive. To make it insensitive, add the typical &lt;kbd&gt;/i&lt;/kbd&gt; (slash i) operator at the end of your RegEx.&lt;/li&gt;&lt;li&gt;If you use a caret (^) to denote a RegEx, it will become part of the Reg. Ex. (that is, matches from start of line).&lt;/li&gt;&lt;li&gt;If the RegEx is invalid, the filter edit field should show a red border and you will not be able to enable the filter.&lt;/li&gt;&lt;li&gt;A useful resource for testing REs (with a full reference) can be found at &lt;a href=&quot;http://www.regexr.com/&quot;&gt;http://www.regexr.com/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;p&gt;To use &lt;b&gt;basic matching&lt;/b&gt; just type any text.&lt;ul&gt;&lt;li&gt;Wildcards: &lt;kbd&gt;*&lt;/kbd&gt; (asterisk) matches zero or more of any character(s), and &lt;kbd&gt;?&lt;/kbd&gt; (question mark) matches any single character.&lt;/li&gt;&lt;li&gt;The match is always case-insensitive.&lt;/li&gt;&lt;li&gt;The match always starts from the beginning of a log line. To ignore characters at the start, use a leading &lt;kbd&gt;*&lt;/kbd&gt; wildcard.&lt;/li&gt;&lt;li&gt;A trailing &lt;kbd&gt;*&lt;/kbd&gt; is always implied (that is, matches anything to the end of the log line). To avoid this, use a RegEx.&lt;/li&gt;&lt;li&gt;You can match literal wildcard characters by prefixing them with a &lt;kbd&gt;\&lt;/kbd&gt; (backslash) character (eg. &quot;foo\*bar&quot; matches &quot;foo*bar&quot;).&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;p&gt;After &lt;b&gt;editing text&lt;/b&gt;, press ENTER or TAB key (or click anywhere outside the box) to update the filter.&lt;/p&gt;&lt;p&gt;To &lt;b&gt;remove an entry&lt;/b&gt; from the filter selector list, first choose it, and while in the line editor press &lt;kbd&gt;Shift-Delete&lt;/kbd&gt; (or &lt;kbd&gt;Shift-Backspace&lt;/kbd&gt;) key combination. The default filters cannot be removed. Up to 50 filters are stored.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head&gt;&lt;style&gt;kbd {background-color: palette(alternate-base); font-size: large; white-space: nowrap;}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;Фільтр підтримує два типи синтаксису: базове зіставлення зі звичайними символами підстановки та повні регулярні вирази в стилі Perl (&lt;code&gt;pcre&lt;/code&gt;).&lt;/p&gt;&lt;p&gt;Типово фільтр показує лише рядки, що збігаються (&lt;b&gt;включний&lt;/b&gt;). Щоб створити &lt;b&gt;виключний&lt;/b&gt; фільтр, який прибирає рядки, що збігаються, додайте на початку виразу &lt;kbd&gt;!&lt;/kbd&gt; (знак оклику).&lt;/p&gt;&lt;p&gt;Щоб використати &lt;b&gt;регулярні вирази&lt;/b&gt; (RegEx), додайте на початку тексту фільтра &lt;kbd&gt;/&lt;/kbd&gt; (скісна риска) або &lt;kbd&gt;^&lt;/kbd&gt; (карет). &lt;ul&gt;&lt;li&gt;Розмістіть &lt;kbd&gt;/&lt;/kbd&gt; або &lt;kbd&gt;^&lt;/kbd&gt; після виключного індикатора &lt;kbd&gt;!&lt;/kbd&gt;, якщо ви його використовуєте.&lt;/li&gt;&lt;li&gt;Типово збіг враховує регістр. Щоб не враховувати регістр, додайте в кінці виразу звичний оператор &lt;kbd&gt;/i&lt;/kbd&gt;.&lt;/li&gt;&lt;li&gt;Якщо для позначення регулярного виразу використано карет (^), він стає частиною виразу (тобто збіг шукається від початку рядка).&lt;/li&gt;&lt;li&gt;Якщо регулярний вираз недійсний, поле введення фільтра матиме червону рамку, і ви не зможете ввімкнути фільтр.&lt;/li&gt;&lt;li&gt;Корисний ресурс для тестування регулярних виразів (з повним довідником): &lt;a href=&quot;http://www.regexr.com/&quot;&gt;http://www.regexr.com/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;p&gt;Щоб використати &lt;b&gt;базове зіставлення&lt;/b&gt;, просто введіть будь-який текст.&lt;ul&gt;&lt;li&gt;Символи підстановки: &lt;kbd&gt;*&lt;/kbd&gt; (зірочка) відповідає нулю або більше будь-яких символів, а &lt;kbd&gt;?&lt;/kbd&gt; (знак питання) відповідає будь-якому одному символу.&lt;/li&gt;&lt;li&gt;Збіг завжди нечутливий до регістру.&lt;/li&gt;&lt;li&gt;Збіг завжди шукається від початку рядка журналу. Щоб пропустити символи на початку, використайте символ підстановки &lt;kbd&gt;*&lt;/kbd&gt; спочатку.&lt;/li&gt;&lt;li&gt;Завершальний &lt;kbd&gt;*&lt;/kbd&gt; завжди мається на увазі (тобто збігається все до кінця рядка журналу). Щоб уникнути цього, використайте регулярний вираз.&lt;/li&gt;&lt;li&gt;Можна шукати символи підстановки буквально, додавши перед ними &lt;kbd&gt;\\&lt;/kbd&gt; (зворотна скісна риска) (напр. &quot;foo\\*bar&quot; відповідає &quot;foo*bar&quot;).&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;p&gt;Після &lt;b&gt;редагування тексту&lt;/b&gt; натисніть ENTER або TAB (або клацніть будь-де поза полем), щоб оновити фільтр.&lt;/p&gt;&lt;p&gt;Щоб &lt;b&gt;видалити запис&lt;/b&gt; зі списку фільтрів, спочатку виберіть його, а в редакторі рядка натисніть комбінацію клавіш &lt;kbd&gt;Shift-Delete&lt;/kbd&gt; (або &lt;kbd&gt;Shift-Backspace&lt;/kbd&gt;). Типові фільтри видалити не можна. Зберігається до 50 фільтрів.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../simulation/debugoutput.cpp" line="293"/>
+        <location filename="../simulation/debugoutput.cpp" line="294"/>
         <source>Debug Console Filter Help</source>
         <translation>Довідка щодо фільтра консолі налагодження</translation>
     </message>
@@ -7007,35 +7007,35 @@ The columns for altitude &quot;GAlt&quot; and for speed &quot;GSpd&quot; are opt
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainwindow.cpp" line="130"/>
-        <location filename="../mainwindow.cpp" line="360"/>
+        <location filename="../mainwindow.cpp" line="135"/>
+        <location filename="../mainwindow.cpp" line="391"/>
         <source>File loaded</source>
         <translation>Файл завантажено</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="245"/>
-        <location filename="../mainwindow.cpp" line="252"/>
+        <location filename="../mainwindow.cpp" line="253"/>
+        <location filename="../mainwindow.cpp" line="260"/>
         <source>Checking for updates...</source>
         <translation>Перевірка оновлень...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="281"/>
+        <location filename="../mainwindow.cpp" line="289"/>
         <source>The new theme will be loaded the next time you start Companion.</source>
         <translation>Нову тему буде завантажено під час наступного запуску Companion.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="371"/>
+        <location filename="../mainwindow.cpp" line="402"/>
         <source>Open Models and Settings file</source>
         <translation>Відкрити файл моделей і налаштувань</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="378"/>
-        <location filename="../mainwindow.cpp" line="385"/>
+        <location filename="../mainwindow.cpp" line="409"/>
+        <location filename="../mainwindow.cpp" line="416"/>
         <source>File saved</source>
         <translation>Файл збережено</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="431"/>
+        <location filename="../mainwindow.cpp" line="462"/>
         <source>There are unsaved file changes which you may lose when switching radio types.
 
 Do you wish to continue?</source>
@@ -7044,809 +7044,844 @@ Do you wish to continue?</source>
 Продовжити?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="487"/>
+        <location filename="../mainwindow.cpp" line="518"/>
         <source>No local SD structure path configured!</source>
         <translation>Не налаштовано локальний шлях до структури SD!</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="489"/>
+        <location filename="../mainwindow.cpp" line="520"/>
         <source>No Radio or SD card detected!</source>
         <translation>Апаратуру або SD-карту не виявлено!</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="494"/>
+        <location filename="../mainwindow.cpp" line="525"/>
         <source>Synchronize SD</source>
         <translation>Синхронізувати SD</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="496"/>
+        <location filename="../mainwindow.cpp" line="527"/>
         <source>Local Folder</source>
         <translation>Локальна тека</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="497"/>
+        <location filename="../mainwindow.cpp" line="528"/>
         <source>Radio Folder</source>
         <translation>Тека апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="546"/>
-        <location filename="../mainwindow.cpp" line="822"/>
+        <location filename="../mainwindow.cpp" line="577"/>
+        <location filename="../mainwindow.cpp" line="853"/>
         <source>Read Firmware from Radio</source>
         <translation>Прочитати прошивку з апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="559"/>
-        <location filename="../mainwindow.cpp" line="825"/>
-        <location filename="../mainwindow.cpp" line="825"/>
+        <location filename="../mainwindow.cpp" line="590"/>
+        <location filename="../mainwindow.cpp" line="856"/>
+        <location filename="../mainwindow.cpp" line="856"/>
         <source>Read Models and Settings from Radio</source>
         <translation>Прочитати моделі та налаштування з апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="563"/>
+        <location filename="../mainwindow.cpp" line="594"/>
         <source>Initialising</source>
         <translation>Ініціалізація</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="569"/>
+        <location filename="../mainwindow.cpp" line="600"/>
         <source>Finished %1</source>
         <translation>Завершено: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="569"/>
+        <location filename="../mainwindow.cpp" line="600"/>
         <source>successfully</source>
         <translation>успішно</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="569"/>
+        <location filename="../mainwindow.cpp" line="600"/>
         <source>with errors</source>
         <translation>з помилками</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="579"/>
+        <location filename="../mainwindow.cpp" line="610"/>
         <source>This function is not yet implemented</source>
         <translation>Ця функція ще не реалізована</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="596"/>
+        <location filename="../mainwindow.cpp" line="627"/>
         <source>Detect Radio</source>
         <translation>Визначити апаратуру</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="597"/>
+        <location filename="../mainwindow.cpp" line="628"/>
         <source>Radio could not be detected by DFU or UF2 modes</source>
         <translation>Апаратуру не вдалося виявити в режимах DFU або UF2</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="598"/>
+        <location filename="../mainwindow.cpp" line="629"/>
         <source>Check cable is securely connected and radio lights are illuminated</source>
         <translation>Перевірте, чи кабель надійно підключений і чи світяться індикатори апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="599"/>
+        <location filename="../mainwindow.cpp" line="630"/>
         <source>Note: USB mode is not suitable for reading firmware.</source>
         <translation>Примітка: режим USB не підходить для читання прошивки.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="603"/>
+        <location filename="../mainwindow.cpp" line="634"/>
         <source>Read Firmware From Radio</source>
         <translation>Прочитати прошивку з апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="613"/>
+        <location filename="../mainwindow.cpp" line="644"/>
         <source>Could not read radio firmware: %1</source>
         <translation>Не вдалося прочитати прошивку апаратури: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="638"/>
+        <location filename="../mainwindow.cpp" line="669"/>
         <source>EdgeTX Home Page: &lt;a href=&apos;%1&apos;&gt;%1&lt;/a&gt;</source>
         <translation>Домашня сторінка EdgeTX: &lt;a href=&apos;%1&apos;&gt;%1&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="640"/>
+        <location filename="../mainwindow.cpp" line="671"/>
         <source>The EdgeTX project was originally forked from &lt;a href=&apos;%1&apos;&gt;OpenTX&lt;/a&gt;</source>
         <translation>Проєкт EdgeTX спочатку був відгалужений від &lt;a href=&apos;%1&apos;&gt;OpenTX&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="642"/>
+        <location filename="../mainwindow.cpp" line="673"/>
         <source>If you&apos;ve found this program useful, please support by &lt;a href=&apos;%1&apos;&gt;donating&lt;/a&gt;</source>
         <translation>Якщо ця програма вам стала в нагоді, підтримайте її &lt;a href=&apos;%1&apos;&gt;пожертвою&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="652"/>
+        <location filename="../mainwindow.cpp" line="683"/>
         <source>File new &lt;a href=&apos;%1&apos;&gt;Issue or Request&lt;/a&gt;</source>
         <translation>Створити &lt;a href=&apos;%1&apos;&gt;запит або повідомлення про проблему&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="654"/>
+        <location filename="../mainwindow.cpp" line="685"/>
         <source>Copyright</source>
         <translation>Авторське право</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="658"/>
+        <location filename="../mainwindow.cpp" line="689"/>
         <source>About EdgeTX Companion</source>
         <translation>Про EdgeTX Companion</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="737"/>
+        <location filename="../mainwindow.cpp" line="768"/>
         <source>%1 %2 - Radio: %3 - Profile: %4</source>
         <translation>%1 %2 - Апаратура: %3 - Профіль: %4</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="807"/>
+        <location filename="../mainwindow.cpp" line="838"/>
         <source>New</source>
         <translation>Створити</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="807"/>
+        <location filename="../mainwindow.cpp" line="838"/>
         <source>Create a new Models and Settings file</source>
         <translation>Створити новий файл моделей і налаштувань</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="808"/>
+        <location filename="../mainwindow.cpp" line="839"/>
         <source>Open...</source>
         <translation>Відкрити...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="808"/>
+        <location filename="../mainwindow.cpp" line="839"/>
         <source>Open an existing Models and Settings file</source>
         <translation>Відкрити наявний файл моделей і налаштувань</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="809"/>
+        <location filename="../mainwindow.cpp" line="840"/>
         <source>Save</source>
         <translation>Зберегти</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="809"/>
+        <location filename="../mainwindow.cpp" line="840"/>
         <source>Save to Models and Settings file</source>
         <translation>Зберегти у файл моделей і налаштувань</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="810"/>
+        <location filename="../mainwindow.cpp" line="841"/>
         <source>Save As...</source>
         <translation>Зберегти як...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="810"/>
+        <location filename="../mainwindow.cpp" line="841"/>
         <source>Save Models and Settings to another file name</source>
         <translation>Зберегти моделі та налаштування під іншою назвою</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="811"/>
+        <location filename="../mainwindow.cpp" line="842"/>
         <source>Close</source>
         <translation>Закрити</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="811"/>
+        <location filename="../mainwindow.cpp" line="842"/>
         <source>Close Models and Settings file</source>
         <translation>Закрити файл моделей і налаштувань</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="812"/>
+        <location filename="../mainwindow.cpp" line="843"/>
         <source>Recent Files</source>
         <translation>Нещодавні файли</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="812"/>
+        <location filename="../mainwindow.cpp" line="843"/>
         <source>List of recently used files</source>
         <translation>Список нещодавно використаних файлів</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="813"/>
-        <location filename="../mainwindow.cpp" line="813"/>
+        <location filename="../mainwindow.cpp" line="844"/>
+        <location filename="../mainwindow.cpp" line="844"/>
         <source>Write Models and Settings to SD Path</source>
         <translation>Записати моделі та налаштування в шлях SD</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="814"/>
-        <location filename="../mainwindow.cpp" line="814"/>
+        <location filename="../mainwindow.cpp" line="845"/>
+        <location filename="../mainwindow.cpp" line="845"/>
         <source>Read Models and Settings from SD Path</source>
         <translation>Прочитати моделі та налаштування зі шляху SD</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="815"/>
+        <location filename="../mainwindow.cpp" line="846"/>
         <source>Exit</source>
         <translation>Вийти</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="815"/>
+        <location filename="../mainwindow.cpp" line="846"/>
         <source>Exit the application</source>
         <translation>Вийти з програми</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="817"/>
+        <location filename="../mainwindow.cpp" line="848"/>
         <source>Edit Preferences...</source>
         <translation>Параметри...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="817"/>
+        <location filename="../mainwindow.cpp" line="848"/>
         <source>Edit %1 and Simulator preferences (including radio profiles) settings</source>
         <translation>Редагувати параметри %1 та симулятора (зокрема профілі апаратури)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="818"/>
+        <location filename="../mainwindow.cpp" line="849"/>
         <source>Export Settings...</source>
         <translation>Експортувати налаштування...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="818"/>
+        <location filename="../mainwindow.cpp" line="849"/>
         <source>Save all the current %1 and Simulator preferences (including radio profiles) to a file.</source>
         <translation>Зберегти всі поточні параметри %1 та симулятора (зокрема профілі апаратури) у файл.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="819"/>
+        <location filename="../mainwindow.cpp" line="850"/>
         <source>Import Settings...</source>
         <translation>Імпортувати налаштування...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="819"/>
+        <location filename="../mainwindow.cpp" line="850"/>
         <source>Load %1 and Simulator preferences from a prevously exported settings file.</source>
         <translation>Завантажити параметри %1 та симулятора з раніше експортованого файлу налаштувань.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="821"/>
+        <location filename="../mainwindow.cpp" line="852"/>
         <source>Edit Radio Splash Image...</source>
         <translation>Редагувати заставку апаратури...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="821"/>
+        <location filename="../mainwindow.cpp" line="852"/>
         <source>Edit the splash image of your Radio</source>
         <translation>Редагувати заставку вашої апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="822"/>
+        <location filename="../mainwindow.cpp" line="853"/>
         <source>Read firmware from Radio</source>
         <translation>Прочитати прошивку з апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="823"/>
+        <location filename="../mainwindow.cpp" line="854"/>
         <source>Write Firmware to Radio</source>
         <translation>Записати прошивку в апаратуру</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="823"/>
+        <location filename="../mainwindow.cpp" line="854"/>
         <source>Write firmware to Radio</source>
         <translation>Записати прошивку в апаратуру</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="824"/>
-        <location filename="../mainwindow.cpp" line="824"/>
+        <location filename="../mainwindow.cpp" line="855"/>
+        <location filename="../mainwindow.cpp" line="855"/>
         <source>Write Models and Settings to Radio</source>
         <translation>Записати моделі та налаштування в апаратуру</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="826"/>
+        <location filename="../mainwindow.cpp" line="857"/>
         <source>Write Backup to Radio</source>
         <translation>Записати резервну копію в апаратуру</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="826"/>
+        <location filename="../mainwindow.cpp" line="857"/>
         <source>Write Backup from file to Radio</source>
         <translation>Записати резервну копію з файлу в апаратуру</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="827"/>
+        <location filename="../mainwindow.cpp" line="858"/>
         <source>Backup Radio to File</source>
         <translation>Резервна копія апаратури у файл</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="827"/>
+        <location filename="../mainwindow.cpp" line="858"/>
         <source>Save a complete backup file of all settings and model data in the Radio</source>
         <translation>Зберегти повну резервну копію всіх налаштувань і даних моделей апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="828"/>
-        <location filename="../mainwindow.cpp" line="1564"/>
+        <location filename="../mainwindow.cpp" line="859"/>
+        <location filename="../mainwindow.cpp" line="1610"/>
         <source>Connected Radios</source>
         <translation>Підключена апаратура</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="828"/>
+        <location filename="../mainwindow.cpp" line="859"/>
         <source>Get a list of connected radios</source>
         <translation>Отримати список підключеної апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="830"/>
+        <location filename="../mainwindow.cpp" line="861"/>
         <source>Compare Models</source>
         <translation>Порівняти моделі</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="830"/>
+        <location filename="../mainwindow.cpp" line="861"/>
         <source>Compare models</source>
         <translation>Порівняти моделі</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="831"/>
+        <location filename="../mainwindow.cpp" line="862"/>
         <source>Update components...</source>
         <translation>Оновити компоненти...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="831"/>
+        <location filename="../mainwindow.cpp" line="862"/>
         <source>Download and update EdgeTX components and supporting resources</source>
         <translation>Завантажити й оновити компоненти EdgeTX та допоміжні ресурси</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="832"/>
+        <location filename="../mainwindow.cpp" line="863"/>
         <source>Synchronize SD card...</source>
         <translation>Синхронізувати SD-карту...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="832"/>
+        <location filename="../mainwindow.cpp" line="863"/>
         <source>SD card synchronization</source>
         <translation>Синхронізація SD-карти</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="833"/>
+        <location filename="../mainwindow.cpp" line="864"/>
         <source>View Log File...</source>
         <translation>Переглянути файл журналу...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="833"/>
+        <location filename="../mainwindow.cpp" line="864"/>
         <source>Open and view log file</source>
         <translation>Відкрити й переглянути файл журналу</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="835"/>
+        <location filename="../mainwindow.cpp" line="866"/>
         <source>Radio Profiles</source>
         <translation>Профілі апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="835"/>
+        <location filename="../mainwindow.cpp" line="866"/>
         <source>Create or Select Radio Profiles</source>
         <translation>Створити або вибрати профілі апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="836"/>
+        <location filename="../mainwindow.cpp" line="867"/>
         <source>Add Radio Profile</source>
         <translation>Додати профіль апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="836"/>
+        <location filename="../mainwindow.cpp" line="867"/>
         <source>Create a new Radio Settings Profile</source>
         <translation>Створити новий профіль налаштувань апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="837"/>
+        <location filename="../mainwindow.cpp" line="868"/>
         <source>Copy Current Radio Profile</source>
         <translation>Копіювати поточний профіль апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="837"/>
+        <location filename="../mainwindow.cpp" line="868"/>
         <source>Duplicate current Radio Settings Profile</source>
         <translation>Дублювати поточний профіль налаштувань апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="838"/>
+        <location filename="../mainwindow.cpp" line="869"/>
         <source>Delete Current Radio Profile...</source>
         <translation>Видалити поточний профіль апаратури...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="838"/>
+        <location filename="../mainwindow.cpp" line="869"/>
         <source>Delete the current Radio Settings Profile</source>
         <translation>Видалити поточний профіль налаштувань апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="840"/>
+        <location filename="../mainwindow.cpp" line="871"/>
         <source>File Toolbar</source>
         <translation>Панель файлів</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="840"/>
+        <location filename="../mainwindow.cpp" line="871"/>
         <source>Configure File toolbar visibility</source>
         <translation>Налаштувати видимість панелі файлів</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="841"/>
+        <location filename="../mainwindow.cpp" line="872"/>
         <source>Models Toolbar</source>
         <translation>Панель моделей</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="841"/>
+        <location filename="../mainwindow.cpp" line="872"/>
         <source>Configure Models toolbar visibility</source>
         <translation>Налаштувати видимість панелі моделей</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="842"/>
+        <location filename="../mainwindow.cpp" line="873"/>
         <source>Radio Toolbar</source>
         <translation>Панель апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="842"/>
+        <location filename="../mainwindow.cpp" line="873"/>
         <source>Configure Radio toolbar visibility</source>
         <translation>Налаштувати видимість панелі апаратури</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="843"/>
+        <location filename="../mainwindow.cpp" line="874"/>
         <source>Settings Toolbar</source>
         <translation>Панель налаштувань</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="843"/>
+        <location filename="../mainwindow.cpp" line="874"/>
         <source>Configure Settings toolbar visibility</source>
         <translation>Налаштувати видимість панелі налаштувань</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="844"/>
+        <location filename="../mainwindow.cpp" line="875"/>
         <source>Tools Toolbar</source>
         <translation>Панель інструментів</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="844"/>
+        <location filename="../mainwindow.cpp" line="875"/>
         <source>Configure Tools toolbar visibility</source>
         <translation>Налаштувати видимість панелі інструментів</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="846"/>
+        <location filename="../mainwindow.cpp" line="877"/>
         <source>Tabbed Windows</source>
         <translation>Вікна у вкладках</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="846"/>
+        <location filename="../mainwindow.cpp" line="877"/>
         <source>Use tabs to arrange open windows.</source>
         <translation>Розташувати відкриті вікна у вкладках.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="847"/>
+        <location filename="../mainwindow.cpp" line="878"/>
         <source>Tile Windows</source>
         <translation>Мозаїка вікон</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="847"/>
+        <location filename="../mainwindow.cpp" line="878"/>
         <source>Arrange open windows across all the available space.</source>
         <translation>Розташувати відкриті вікна на всьому доступному просторі.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="848"/>
+        <location filename="../mainwindow.cpp" line="879"/>
         <source>Cascade Windows</source>
         <translation>Каскад вікон</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="848"/>
+        <location filename="../mainwindow.cpp" line="879"/>
         <source>Arrange all open windows in a stack.</source>
         <translation>Розташувати всі відкриті вікна каскадом.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="849"/>
+        <location filename="../mainwindow.cpp" line="880"/>
         <source>Close All Windows</source>
         <translation>Закрити всі вікна</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="849"/>
+        <location filename="../mainwindow.cpp" line="880"/>
         <source>Closes all open files (prompts to save if necessary.</source>
         <translation>Закриває всі відкриті файли (за потреби пропонує зберегти.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="851"/>
+        <location filename="../mainwindow.cpp" line="882"/>
         <source>Check for updates...</source>
         <translation>Перевірити оновлення...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="851"/>
+        <location filename="../mainwindow.cpp" line="882"/>
         <source>Check for updates to EdgeTX and supporting resources</source>
         <translation>Перевірити оновлення EdgeTX та допоміжних ресурсів</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="852"/>
+        <location filename="../mainwindow.cpp" line="883"/>
         <source>Release notes...</source>
         <translation>Нотатки до випуску...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="852"/>
+        <location filename="../mainwindow.cpp" line="883"/>
         <source>Show release notes</source>
         <translation>Показати нотатки до випуску</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="853"/>
+        <location filename="../mainwindow.cpp" line="884"/>
         <source>About</source>
         <translation>Про програму</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="853"/>
+        <location filename="../mainwindow.cpp" line="884"/>
         <source>Show the application&apos;s About box</source>
         <translation>Показати вікно «Про програму»</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="855"/>
-        <location filename="../mainwindow.cpp" line="866"/>
+        <location filename="../mainwindow.cpp" line="886"/>
+        <location filename="../mainwindow.cpp" line="898"/>
         <source>File</source>
         <translation>Файл</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="856"/>
+        <location filename="../mainwindow.cpp" line="887"/>
         <source>View</source>
         <translation>Вигляд</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="857"/>
-        <location filename="../mainwindow.cpp" line="867"/>
+        <location filename="../mainwindow.cpp" line="888"/>
+        <location filename="../mainwindow.cpp" line="899"/>
         <source>Models</source>
         <translation>Моделі</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="858"/>
-        <location filename="../mainwindow.cpp" line="869"/>
+        <location filename="../mainwindow.cpp" line="889"/>
+        <location filename="../mainwindow.cpp" line="901"/>
         <source>Settings</source>
         <translation>Налаштування</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="859"/>
+        <location filename="../mainwindow.cpp" line="890"/>
         <source>Set Icon Theme</source>
         <translation>Тема піктограм</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="860"/>
+        <location filename="../mainwindow.cpp" line="891"/>
+        <source>Set Color Scheme</source>
+        <translation>Колірна схема</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="892"/>
         <source>Set Icon Size</source>
         <translation>Розмір піктограм</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="861"/>
-        <location filename="../mainwindow.cpp" line="868"/>
+        <location filename="../mainwindow.cpp" line="893"/>
+        <location filename="../mainwindow.cpp" line="900"/>
         <source>Radio</source>
         <translation>Апаратура</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="862"/>
-        <location filename="../mainwindow.cpp" line="870"/>
+        <location filename="../mainwindow.cpp" line="894"/>
+        <location filename="../mainwindow.cpp" line="902"/>
         <source>Tools</source>
         <translation>Інструменти</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="863"/>
+        <location filename="../mainwindow.cpp" line="895"/>
         <source>Window</source>
         <translation>Вікно</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="864"/>
+        <location filename="../mainwindow.cpp" line="896"/>
         <source>Help</source>
         <translation>Довідка</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="875"/>
+        <location filename="../mainwindow.cpp" line="907"/>
         <source>Some text will not be translated until the next time you start Companion. Please note that some translations may not be complete.</source>
         <translation>Частина тексту буде перекладена лише після наступного запуску Companion. Зверніть увагу, що деякі переклади можуть бути неповними.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="883"/>
+        <location filename="../mainwindow.cpp" line="915"/>
         <source>Ctrl+Shift+S</source>
         <translation>Ctrl+Shift+S</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="896"/>
+        <location filename="../mainwindow.cpp" line="928"/>
         <source>Ctrl+Alt+R</source>
         <translation>Ctrl+Alt+R</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="897"/>
+        <location filename="../mainwindow.cpp" line="929"/>
         <source>Ctrl+Alt+D</source>
         <translation>Ctrl+Alt+D</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="905"/>
+        <location filename="../mainwindow.cpp" line="937"/>
         <source>Ctrl+Alt+L</source>
         <translation>Ctrl+Alt+L</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="972"/>
+        <location filename="../mainwindow.cpp" line="1004"/>
         <source>Classical</source>
         <translation>Класична</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="972"/>
+        <location filename="../mainwindow.cpp" line="1004"/>
         <source>The classic companion9x icon theme</source>
         <translation>Класична тема піктограм companion9x</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="973"/>
+        <location filename="../mainwindow.cpp" line="1005"/>
         <source>Yerico</source>
         <translation>Yerico</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="973"/>
+        <location filename="../mainwindow.cpp" line="1005"/>
         <source>Yellow round honey sweet icon theme</source>
         <translation>Жовта кругла медово-солодка тема піктограм</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="974"/>
+        <location filename="../mainwindow.cpp" line="1006"/>
         <source>Monochrome</source>
         <translation>Монохромна</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="974"/>
+        <location filename="../mainwindow.cpp" line="1006"/>
         <source>A monochrome black icon theme</source>
         <translation>Монохромна чорна тема піктограм</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="975"/>
+        <location filename="../mainwindow.cpp" line="1007"/>
         <source>MonoBlue</source>
         <translation>MonoBlue</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="975"/>
+        <location filename="../mainwindow.cpp" line="1007"/>
         <source>A monochrome blue icon theme</source>
         <translation>Монохромна синя тема піктограм</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="976"/>
+        <location filename="../mainwindow.cpp" line="1008"/>
         <source>MonoWhite</source>
         <translation>MonoWhite</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="976"/>
+        <location filename="../mainwindow.cpp" line="1008"/>
         <source>A monochrome white icon theme</source>
         <translation>Монохромна біла тема піктограм</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="982"/>
+        <location filename="../mainwindow.cpp" line="1014"/>
+        <source>System</source>
+        <translation>Системна</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1015"/>
+        <source>Follow the system light or dark appearance</source>
+        <translation>Як у системі: світла або темна</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1017"/>
+        <source>Light</source>
+        <translation>Світла</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1018"/>
+        <source>Always use the light color scheme</source>
+        <translation>Завжди використовувати світлу колірну схему</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1020"/>
+        <source>Dark</source>
+        <translation>Темна</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1020"/>
+        <source>Always use the dark color scheme</source>
+        <translation>Завжди використовувати темну колірну схему</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.cpp" line="1028"/>
         <source>Small</source>
         <translation>Малі</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="982"/>
+        <location filename="../mainwindow.cpp" line="1028"/>
         <source>Use small toolbar icons</source>
         <translation>Малі піктограми панелей</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="983"/>
+        <location filename="../mainwindow.cpp" line="1029"/>
         <source>Normal</source>
         <translation>Звичайні</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="983"/>
+        <location filename="../mainwindow.cpp" line="1029"/>
         <source>Use normal size toolbar icons</source>
         <translation>Звичайні піктограми панелей</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="984"/>
+        <location filename="../mainwindow.cpp" line="1030"/>
         <source>Big</source>
         <translation>Великі</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="984"/>
+        <location filename="../mainwindow.cpp" line="1030"/>
         <source>Use big toolbar icons</source>
         <translation>Великі піктограми панелей</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="985"/>
+        <location filename="../mainwindow.cpp" line="1031"/>
         <source>Huge</source>
         <translation>Величезні</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="985"/>
+        <location filename="../mainwindow.cpp" line="1031"/>
         <source>Use huge toolbar icons</source>
         <translation>Величезні піктограми панелей</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1140"/>
+        <location filename="../mainwindow.cpp" line="1186"/>
         <source>Set Menu Language</source>
         <translation>Мова меню</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1144"/>
+        <location filename="../mainwindow.cpp" line="1190"/>
         <source>System language</source>
         <translation>Мова системи</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1144"/>
+        <location filename="../mainwindow.cpp" line="1190"/>
         <source>Use default system language.</source>
         <translation>Використовувати типову мову системи.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1148"/>
+        <location filename="../mainwindow.cpp" line="1194"/>
         <source>Use %1 language (some translations may not be complete).</source>
         <translation>Використовувати мову: %1 (деякі переклади можуть бути неповними).</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1160"/>
+        <location filename="../mainwindow.cpp" line="1206"/>
         <source>Ready</source>
         <translation>Готово</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1213"/>
+        <location filename="../mainwindow.cpp" line="1259"/>
         <source>%2</source>
         <translation>%2</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1241"/>
+        <location filename="../mainwindow.cpp" line="1287"/>
         <source>Alt+%1</source>
         <translation>Alt+%1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1313"/>
+        <location filename="../mainwindow.cpp" line="1359"/>
         <source>Cannot add profile</source>
         <translation>Не вдалося додати профіль</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1313"/>
+        <location filename="../mainwindow.cpp" line="1359"/>
         <source>There is no space left to add a new profile. Delete an exsting profile before adding a new one.</source>
         <translation>Не залишилось місця для нового профілю. Видаліть наявний профіль перед додаванням нового.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1344"/>
+        <location filename="../mainwindow.cpp" line="1390"/>
         <source> - Copy</source>
         <translation> - копія</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1353"/>
+        <location filename="../mainwindow.cpp" line="1399"/>
         <source>Companion :: Open files warning</source>
         <translation>Companion :: Попередження про відкриті файли</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1353"/>
+        <location filename="../mainwindow.cpp" line="1399"/>
         <source>Please save or close modified file(s) before deleting the active profile.</source>
         <translation>Збережіть або закрийте змінені файли перед видаленням активного профілю.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1361"/>
+        <location filename="../mainwindow.cpp" line="1407"/>
         <source>Not possible to remove profile</source>
         <translation>Неможливо видалити профіль</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1361"/>
+        <location filename="../mainwindow.cpp" line="1407"/>
         <source>The default profile can not be removed.</source>
         <translation>Типовий профіль не можна видалити.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1366"/>
+        <location filename="../mainwindow.cpp" line="1412"/>
         <source>Confirm Delete Profile</source>
         <translation>Підтвердіть видалення профілю</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1367"/>
+        <location filename="../mainwindow.cpp" line="1413"/>
         <source>Are you sure you wish to delete the &quot;%1&quot; radio profile? There is no way to undo this action!</source>
         <translation>Ви впевнені, що хочете видалити профіль апаратури &quot;%1&quot;? Цю дію неможливо скасувати!</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1389"/>
+        <location filename="../mainwindow.cpp" line="1435"/>
         <source>Please save or close all modified files before importing preferences</source>
         <translation>Збережіть або закрийте всі змінені файли перед імпортом параметрів</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1392"/>
+        <location filename="../mainwindow.cpp" line="1438"/>
         <source>&lt;html&gt;&lt;p&gt;%1 and Simulator preferences can be imported (restored) from a previosly saved export (backup) file. This will replace current preferences with any preferences found in the file.&lt;/p&gt;&lt;p&gt;An automatic backup of the current preferences will be attempted. But if the current preferences are useful then it is recommended that you make a manual backup first.&lt;/p&gt;&lt;p&gt;For best results when importing preferences, &lt;b&gt;close any other %1 windows you may have open, and make sure the standalone Simulator application is not running.&lt;/p&gt;&lt;p&gt;Do you wish to continue?&lt;/p&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;p&gt;Параметри %1 та симулятора можна імпортувати (відновити) з раніше збереженого файлу експорту (резервної копії). Це замінить поточні параметри тими, що знайдуться у файлі.&lt;/p&gt;&lt;p&gt;Буде здійснено спробу автоматичного резервного копіювання поточних параметрів. Але якщо поточні параметри важливі, рекомендуємо спершу зробити резервну копію вручну.&lt;/p&gt;&lt;p&gt;Для кращого результату під час імпорту параметрів &lt;b&gt;закрийте всі інші вікна %1 і переконайтеся, що окрема програма Simulator не запущена.&lt;/p&gt;&lt;p&gt;Продовжити?&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1400"/>
+        <location filename="../mainwindow.cpp" line="1446"/>
         <source>Confirm Preferences Import</source>
         <translation>Підтвердіть імпорт параметрів</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1405"/>
+        <location filename="../mainwindow.cpp" line="1451"/>
         <source>Select %1:</source>
         <translation>Виберіть %1:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1410"/>
+        <location filename="../mainwindow.cpp" line="1456"/>
         <source>backup</source>
         <translation>резервну копію</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1412"/>
+        <location filename="../mainwindow.cpp" line="1458"/>
         <source>Press the &apos;Ignore&apos; button to continue anyway.</source>
         <translation>Натисніть кнопку «Ігнорувати», щоб усе одно продовжити.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1422"/>
+        <location filename="../mainwindow.cpp" line="1468"/>
         <source>The preferences could not be imported.</source>
         <translation>Не вдалося імпортувати параметри.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1425"/>
+        <location filename="../mainwindow.cpp" line="1471"/>
         <source>&lt;html&gt;&lt;p&gt;New preferences have been imported from:&lt;br&gt; %1.&lt;/p&gt;&lt;p&gt;%2 will now re-initialize.&lt;/p&gt;&lt;p&gt;Note that you may need to close and restart %2 before some preferences like language and icon theme take effect.&lt;/p&gt;</source>
         <translation>&lt;html&gt;&lt;p&gt;Нові параметри імпортовано з:&lt;br&gt; %1.&lt;/p&gt;&lt;p&gt;%2 буде повторно ініціалізовано.&lt;/p&gt;&lt;p&gt;Можливо, потрібно закрити й перезапустити %2, щоб деякі параметри, як-от мова та тема піктограм, набули чинності.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1432"/>
+        <location filename="../mainwindow.cpp" line="1478"/>
         <source>&lt;p&gt;The previous preferences were backed up to:&lt;br&gt; %1&lt;/p&gt;</source>
         <translation>&lt;p&gt;Попередні параметри збережено в:&lt;br&gt; %1&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1484"/>
+        <location filename="../mainwindow.cpp" line="1530"/>
         <source>Read Models and Settings from Profile SD Path</source>
         <translation>Прочитати моделі та налаштування зі шляху SD профілю</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1494"/>
+        <location filename="../mainwindow.cpp" line="1540"/>
         <source>Models and Settings read</source>
         <translation>Моделі та налаштування прочитано</translation>
     </message>
@@ -13625,121 +13660,121 @@ If this is checked the throttle will be reversed.  Idle will be forward, trim wi
 <context>
     <name>SimulatorMain</name>
     <message>
-        <location filename="../simulator.cpp" line="69"/>
+        <location filename="../simulator.cpp" line="70"/>
         <source>EdgeTx Simulator</source>
         <translation>Симулятор EdgeTX</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="78"/>
+        <location filename="../simulator.cpp" line="79"/>
         <source>Available profiles:</source>
         <translation>Доступні профілі:</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="82"/>
+        <location filename="../simulator.cpp" line="83"/>
         <source>ID: </source>
         <translation>ID: </translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="82"/>
+        <location filename="../simulator.cpp" line="83"/>
         <source>Name: </source>
         <translation>Назва: </translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="85"/>
+        <location filename="../simulator.cpp" line="86"/>
         <source>Available radios:</source>
         <translation>Доступні апаратури:</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="120"/>
+        <location filename="../simulator.cpp" line="121"/>
         <source>Radio profile ID or Name to use for simulator.</source>
         <translation>ID або назва профілю апаратури для симулятора.</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="121"/>
+        <location filename="../simulator.cpp" line="122"/>
         <source>profile</source>
         <translation>profile</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="124"/>
+        <location filename="../simulator.cpp" line="125"/>
         <source>Radio type to simulate (usually defined in profile).</source>
         <translation>Тип апаратури для симуляції (зазвичай визначається в профілі).</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="125"/>
+        <location filename="../simulator.cpp" line="126"/>
         <source>radio</source>
         <translation>radio</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="128"/>
+        <location filename="../simulator.cpp" line="129"/>
         <source>Directory containing the SD card image to use. The default is configured in the chosen Radio Profile.</source>
         <translation>Тека із образом SD-карти. Типове значення задається у вибраному профілі апаратури.</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="129"/>
+        <location filename="../simulator.cpp" line="130"/>
         <source>path</source>
         <translation>path</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="132"/>
+        <location filename="../simulator.cpp" line="133"/>
         <source>Data source type to use. One of:</source>
         <translation>Тип джерела даних. Один із:</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="133"/>
+        <location filename="../simulator.cpp" line="134"/>
         <source>type</source>
         <translation>type</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="136"/>
+        <location filename="../simulator.cpp" line="137"/>
         <source>Flags passed from Companion</source>
         <translation>Прапорці, передані з Companion</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="137"/>
+        <location filename="../simulator.cpp" line="138"/>
         <source>flags</source>
         <translation>flags</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="139"/>
+        <location filename="../simulator.cpp" line="140"/>
         <source>data-source</source>
         <translation>data-source</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="140"/>
+        <location filename="../simulator.cpp" line="141"/>
         <source>Radio data (.bin/.eeprom/.etx) image file to use OR data folder path (for Horus-style radios).
 NOTE: any existing EEPROM data incompatible with the selected radio type may be overwritten!</source>
         <translation>Файл образу даних апаратури (.bin/.eeprom/.etx) АБО шлях до теки даних (для апаратур типу Horus).
 УВАГА: наявні дані EEPROM, несумісні з вибраним типом апаратури, можуть бути перезаписані!</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="142"/>
+        <location filename="../simulator.cpp" line="143"/>
         <source>[data-source]</source>
         <translation>[data-source]</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="181"/>
+        <location filename="../simulator.cpp" line="182"/>
         <source>Error: Profile ID %1 was not found.</source>
         <translation>Помилка: профіль з ID %1 не знайдено.</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="231"/>
+        <location filename="../simulator.cpp" line="232"/>
         <source>Unrecognized startup data source type: %1</source>
         <translation>Нерозпізнаний тип джерела даних запуску: %1</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="288"/>
+        <location filename="../simulator.cpp" line="295"/>
         <source>WARNING: couldn&apos;t initialize SDL:
 %1</source>
         <translation>ПОПЕРЕДЖЕННЯ: не вдалося ініціалізувати SDL:
 %1</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="299"/>
+        <location filename="../simulator.cpp" line="306"/>
         <source>ERROR: No simulator libraries available.</source>
         <translation>ПОМИЛКА: немає доступних бібліотек симулятора.</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="345"/>
+        <location filename="../simulator.cpp" line="352"/>
         <source>ERROR: Couldn&apos;t start simulator, missing radio/profile/data file/folder.
   Profile ID: [%1]; Radio ID: [%2];
 Data File: [%3]</source>
@@ -13748,14 +13783,14 @@ Data File: [%3]</source>
 Файл даних: [%3]</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="351"/>
+        <location filename="../simulator.cpp" line="358"/>
         <source>ERROR: Radio profile or simulator firmware not found.
 Profile ID: [%1]; Radio ID: [%2]</source>
         <translation>ПОМИЛКА: профіль апаратури або прошивку симулятора не знайдено.
 ID профілю: [%1]; ID апаратури: [%2]</translation>
     </message>
     <message>
-        <location filename="../simulator.cpp" line="392"/>
+        <location filename="../simulator.cpp" line="399"/>
         <source>Unknown error during Simulator startup.</source>
         <translation>Невідома помилка під час запуску симулятора.</translation>
     </message>
@@ -17511,42 +17546,42 @@ Timestamp</source>
     </message>
     <message>
         <location filename="../updates/updateoptionsdialog.cpp" line="80"/>
-        <location filename="../updates/updateoptionsdialog.cpp" line="149"/>
+        <location filename="../updates/updateoptionsdialog.cpp" line="150"/>
         <source>Filter</source>
         <translation>Фільтр</translation>
     </message>
     <message>
-        <location filename="../updates/updateoptionsdialog.cpp" line="115"/>
+        <location filename="../updates/updateoptionsdialog.cpp" line="116"/>
         <source>Max.Expected</source>
         <translation>Макс. очікувано</translation>
     </message>
     <message>
-        <location filename="../updates/updateoptionsdialog.cpp" line="119"/>
+        <location filename="../updates/updateoptionsdialog.cpp" line="120"/>
         <source>No Limit</source>
         <translation>Без обмежень</translation>
     </message>
     <message>
-        <location filename="../updates/updateoptionsdialog.cpp" line="123"/>
+        <location filename="../updates/updateoptionsdialog.cpp" line="124"/>
         <source>Download</source>
         <translation>Завантаження</translation>
     </message>
     <message>
-        <location filename="../updates/updateoptionsdialog.cpp" line="127"/>
+        <location filename="../updates/updateoptionsdialog.cpp" line="128"/>
         <source>Decompress</source>
         <translation>Розпакування</translation>
     </message>
     <message>
-        <location filename="../updates/updateoptionsdialog.cpp" line="132"/>
+        <location filename="../updates/updateoptionsdialog.cpp" line="133"/>
         <source>Install</source>
         <translation>Встановлення</translation>
     </message>
     <message>
-        <location filename="../updates/updateoptionsdialog.cpp" line="144"/>
+        <location filename="../updates/updateoptionsdialog.cpp" line="145"/>
         <source>Copy</source>
         <translation>Копіювання</translation>
     </message>
     <message>
-        <location filename="../updates/updateoptionsdialog.cpp" line="179"/>
+        <location filename="../updates/updateoptionsdialog.cpp" line="181"/>
         <source>Sub folder</source>
         <translation>Підтека</translation>
     </message>

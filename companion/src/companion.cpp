@@ -245,6 +245,8 @@ int main(int argc, char *argv[])
   app.setStyle(new MyProxyStyle);
 #endif
 
+  Helpers::applyColorScheme(g.colorScheme());
+
   Translations::installTranslators();
 
 #if defined(USE_SDL)
