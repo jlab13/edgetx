@@ -292,20 +292,6 @@ unsigned int Helpers::getBitmappedValue(const unsigned int & field, const unsign
   return (field >> (numbits * index + offset)) & (unsigned int)mask;
 }
 
-void Helpers::applyColorScheme(int scheme)
-{
-#if QT_VERSION >= QT_VERSION_CHECK(6, 8, 0)
-  Qt::ColorScheme cs = Qt::ColorScheme::Unknown;  // follow the system
-  if (scheme == COLOR_SCHEME_LIGHT)
-    cs = Qt::ColorScheme::Light;
-  else if (scheme == COLOR_SCHEME_DARK)
-    cs = Qt::ColorScheme::Dark;
-  QGuiApplication::styleHints()->setColorScheme(cs);
-#else
-  Q_UNUSED(scheme)
-#endif
-}
-
 void Helpers::setBitmappedValue(unsigned int & field, unsigned int value, unsigned int index, unsigned int numbits, unsigned int offset)
 {
   int mask = -1;
